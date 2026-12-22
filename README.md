@@ -13,6 +13,4 @@ we are okay!
 2nd commit.
 last commit for today.
 tfdx
-1stbwbbebbe ebb search algorithm egxxj and g pay the amount forhhb
-3rd commit.
-jfxjxfjxfh
+1stbwbbebbe ebb search algori
